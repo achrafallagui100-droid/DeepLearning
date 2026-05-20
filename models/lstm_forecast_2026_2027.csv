@@ -1,0 +1,9 @@
+quarter,year,qnum,time_idx,predicted_rate,upper,lower
+première-trimestre 2026,2026,1,2026.0,16.22,16.26,16.19
+deuxième-trimestre 2026,2026,2,2026.25,15.92,15.93,15.9
+troisième-trimestre 2026,2026,3,2026.5,15.68,15.69,15.66
+quatrième-trimestre 2026,2026,4,2026.75,15.97,15.98,15.96
+première-trimestre 2027,2027,1,2027.0,16.53,16.54,16.52
+deuxième-trimestre 2027,2027,2,2027.25,16.2,16.21,16.19
+troisième-trimestre 2027,2027,3,2027.5,15.97,15.98,15.96
+quatrième-trimestre 2027,2027,4,2027.75,16.15,16.16,16.14
